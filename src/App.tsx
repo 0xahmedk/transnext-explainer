@@ -7,14 +7,12 @@ import { ProgressNavigation } from "./components/ProgressNavigation";
 import { MobileNavigation } from "./components/MobileNavigation";
 import { IntroductionSection } from "./components/IntroductionSection";
 import { Section } from "./components/Section";
-import { ViewCounter } from "./commons/ViewCounter";
 import { StandardViTTheory } from "./components/StandardViTTheory";
 import { GridViTPlayground } from "./components/GridViTPlayground";
 import { AggregatedAttentionTheory } from "./components/AggregatedAttentionTheory";
 import { FovealLensPlayground } from "./components/FovealLensPlayground";
 import { ConvGLUTheory } from "./components/ConvGLUTheory";
 import { ConvGLUPlayground } from "./components/ConvGLUPlayground";
-import ViewAnalytics from "./commons/ViewAnalytics";
 
 function App() {
   // Mobile warning state
@@ -286,10 +284,6 @@ function App() {
               </a>
             </Box>
 
-            <Box style={{ width: 1, height: 24, background: "#2a2a2e" }} />
-
-            <ViewCounter />
-            <ViewAnalytics />
           </Stack>
         </Container>
       </Box>
